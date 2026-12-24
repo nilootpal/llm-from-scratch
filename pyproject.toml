@@ -4,4 +4,4 @@ version = "0.1.0"
 description = "A GPT-style LLM built from scratch in PyTorch"
 readme = "README.md"
 requires-python = ">=3.10"
-dependencies = ["torch", "tiktoken", "numpy", "jupyterlab"]
+dependencies = ["torch", "tiktoken", "numpy", "jupyterlab", "matplotlib"]
