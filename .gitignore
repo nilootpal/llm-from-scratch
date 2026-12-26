@@ -8,3 +8,5 @@ __pycache__/
 graphify-out/
 *.pth
 gpt2/
+sms_spam_collection/
+*.zip
